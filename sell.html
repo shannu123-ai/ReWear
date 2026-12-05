@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sell your pre-loved fashion on ReWear and give your wardrobe a new story.">
+  <meta name="theme-color" content="#f7f3fa">
+
+  <title>Sell with Us | ReWear</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    ✦ Your wardrobe has stories. Give them another chapter.
+  </div>
+
+  <!-- HEADER -->
+  <header class="main-header">
+
+    <div class="header-main">
+
+      <button class="mobile-menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+
+      <a href="index.html" class="logo" id="homeLogo">
+        rewear<span>.</span>
+      </a>
+
+      <form class="search-container" id="searchForm">
+        <input
+          id="productSearch"
+          type="search"
+          placeholder="Search outfits, brands, aesthetics and more..."
+          autocomplete="off"
+        >
+        <button type="submit" id="searchSubmit" aria-label="Search">⌕</button>
+      </form>
+
+      <div class="header-actions">
+
+        <button class="header-action" id="loginBtn">
+          <span class="action-icon">♙</span>
+          <span>Account</span>
+        </button>
+
+        <button class="header-action" id="wishlistBtn">
+          <span class="action-icon">♡</span>
+          <span>Wishlist</span>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="header-action" id="cartBtn">
+          <span class="action-icon">♧</span>
+          <span>Bag</span>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="main-nav" id="navLinks">
+      <a href="shop.html" class="nav-link">Women</a>
+      <a href="shop.html" class="nav-link">Men</a>
+      <a href="shop.html" class="nav-link">Kids</a>
+      <a href="shop.html" class="nav-link">Babies</a>
+      <a href="shop.html" class="nav-link">Unisex</a>
+      <a href="shop.html" class="nav-link">Footwear</a>
+      <a href="shop.html" class="nav-link">Bags & Accessories</a>
+      <a href="shop.html" class="nav-link">Jewellery</a>
+      <a href="shop.html" class="nav-link">Beauty</a>
+      <a href="shop.html" class="nav-link">Watches</a>
+      <a href="sell.html" class="nav-link sell-nav-btn">Sell with us ↗</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- SELL HERO -->
+    <section class="sell-page-hero section-padding">
+
+      <div class="sell-page-hero-content">
+
+        <span class="eyebrow">YOUR WARDROBE. SOMEONE ELSE'S NEXT FAVOURITE.</span>
+
+        <h1>Give your style<br>another <em>story.</em></h1>
+
+        <p>
+          Your pre-loved pieces deserve more than a forgotten corner
+          of your wardrobe. List them on ReWear and pass the love on.
+        </p>
+
+        <a href="#sellerForm" class="primary-btn">
+          List an item ↗
+        </a>
+
+      </div>
+
+      <div class="sell-page-hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85"
+          alt="Young adults enjoying contemporary fashion"
+        >
+      </div>
+
+    </section>
+
+    <!-- SELLER BENEFITS -->
+    <section class="seller-benefits-section section-padding">
+
+      <div class="centered-heading">
+        <span class="eyebrow">PASS IT ON WITH REWEAR</span>
+        <h2>Make room for something new.</h2>
+        <p>A simple way to give your wardrobe a second life.</p>
+      </div>
+
+      <div class="seller-benefits-grid">
+
+        <article>
+          <span>♡</span>
+          <h3>Clear your closet</h3>
+          <p>Find a new home for the pieces you no longer wear.</p>
+        </article>
+
+        <article>
+          <span>✧</span>
+          <h3>Give fashion another life</h3>
+          <p>Let someone else discover and enjoy your pre-loved finds.</p>
+        </article>
+
+        <article>
+          <span>♧</span>
+          <h3>Make thoughtful choices</h3>
+          <p>Be part of a community that values fashion beyond trends.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- SELLING STEPS -->
+    <section class="seller-steps-section section-padding">
+
+      <div class="centered-heading">
+        <span class="eyebrow">THREE SIMPLE STEPS</span>
+        <h2>How selling works</h2>
+        <p>Your next seller journey starts here.</p>
+      </div>
+
+      <div class="seller-steps-grid">
+
+        <article>
+          <span>01</span>
+          <h3>List your piece</h3>
+          <p>Add photos and details about the item you want to pass on.</p>
+        </article>
+
+        <article>
+          <span>02</span>
+          <h3>Set your price</h3>
+          <p>Choose a price that reflects the item and its condition.</p>
+        </article>
+
+        <article>
+          <span>03</span>
+          <h3>Find its next home</h3>
+          <p>Give another fashion lover the chance to make it theirs.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- SELLER FORM -->
+    <section class="seller-form-section section-padding" id="sellerForm">
+
+      <div class="seller-form-heading">
+        <span class="eyebrow">LET'S GET YOUR ITEM LISTED</span>
+        <h2>List something lovely.</h2>
+        <p>Tell us a little about the piece you're ready to pass on.</p>
+      </div>
+
+      <form id="sellerListingForm" class="seller-listing-form">
+
+        <!-- PRODUCT DETAILS -->
+        <div class="seller-form-group">
+
+          <h3>01. Product information</h3>
+
+          <div class="seller-form-grid">
+
+            <div class="form-field">
+              <label for="sellerProductName">Product name *</label>
+              <input
+                type="text"
+                id="sellerProductName"
+                name="productName"
+                placeholder="e.g. Lavender oversized shirt"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="sellerBrand">Brand</label>
+              <input
+                type="text"
+                id="sellerBrand"
+                name="brand"
+                placeholder="e.g. Zara, H&M, Uniqlo"
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="sellerAudience">Department *</label>
+              <select id="sellerAudience" name="audience" required>
+                <option value="">Select department</option>
+                <option>Women</option>
+                <option>Men</option>
+                <option>Kids</option>
+                <option>Babies</option>
+                <option>Unisex</option>
+                <option>Footwear</option>
+                <option>Bags & Accessories</option>
+                <option>Jewellery</option>
+                <option>Beauty & Makeup</option>
+                <option>Perfumes & Fragrances</option>
+                <option>Watches</option>
+                <option>Lifestyle</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="sellerCategory">Category *</label>
+              <select id="sellerCategory" name="category" required>
+                <option value="">Select category</option>
+                <option>Tops</option>
+                <option>T-Shirts</option>
+                <option>Shirts</option>
+                <option>Dresses</option>
+                <option>Jeans</option>
+                <option>Trousers</option>
+                <option>Skirts</option>
+                <option>Kurtis</option>
+                <option>Sarees</option>
+                <option>Lehengas</option>
+                <option>Co-ord Sets</option>
+                <option>Jackets</option>
+                <option>Hoodies</option>
+                <option>Footwear</option>
+                <option>Handbags</option>
+                <option>Jewellery</option>
+                <option>Watches</option>
+                <option>Beauty</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="sellerSize">Size *</label>
+              <select id="sellerSize" name="size" required>
+                <option value="">Select size</option>
+                <option>XS</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+                <option>XXL</option>
+                <option>Free Size</option>
+                <option>Not Applicable</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="sellerColour">Colour *</label>
+              <input
+                type="text"
+                id="sellerColour"
+                name="colour"
+                placeholder="e.g. Lavender"
+                required
+              >
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- CONDITION -->
+        <div class="seller-form-group">
+
+          <h3>02. Condition and description</h3>
+
+          <div class="seller-form-grid">
+
+            <div class="form-field">
+              <label for="sellerCondition">Item condition *</label>
+              <select id="sellerCondition" name="condition" required>
+                <option value="">Select condition</option>
+                <option>Like New</option>
+                <option>Excellent</option>
+                <option>Good</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="sellerSeason">Season</label>
+              <select id="sellerSeason" name="season">
+                <option value="">Select season</option>
+                <option>Summer</option>
+                <option>Winter</option>
+                <option>All Season</option>
+              </select>
+            </div>
+
+            <div class="form-field full-width">
+              <label for="sellerDescription">Product description *</label>
+              <textarea
+                id="sellerDescription"
+                name="description"
+                rows="5"
+                placeholder="Describe the item, its fit, fabric, usage and any important details..."
+                required
+              ></textarea>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PRICE -->
+        <div class="seller-form-group">
+
+          <h3>03. Set your price</h3>
+
+          <div class="seller-form-grid">
+
+            <div class="form-field">
+              <label for="sellerOriginalPrice">Original price (₹)</label>
+              <input
+                type="number"
+                id="sellerOriginalPrice"
+                name="originalPrice"
+                min="0"
+                placeholder="e.g. 1999"
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="sellerPrice">Your selling price (₹) *</label>
+              <input
+                type="number"
+                id="sellerPrice"
+                name="price"
+                min="1"
+                placeholder="e.g. 799"
+                required
+              >
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- IMAGE UPLOAD -->
+        <div class="seller-form-group">
+
+          <h3>04. Show us your find</h3>
+
+          <div class="seller-upload-area">
+
+            <label for="sellerImages" class="seller-upload-label">
+              <span>＋</span>
+              <strong>Upload product images</strong>
+              <small>Choose clear photos of your item.</small>
+              <small>Accepted formats: JPG, PNG, WEBP</small>
+            </label>
+
+            <input
+              type="file"
+              id="sellerImages"
+              name="images"
+              accept="image/png,image/jpeg,image/webp"
+              multiple
+            >
+
+            <div id="sellerImagePreview" class="seller-image-preview"></div>
+
+          </div>
+
+        </div>
+
+        <!-- SELLER CONTACT -->
+        <div class="seller-form-group">
+
+          <h3>05. Seller information</h3>
+
+          <div class="seller-form-grid">
+
+            <div class="form-field">
+              <label for="sellerName">Your name *</label>
+              <input
+                type="text"
+                id="sellerName"
+                name="sellerName"
+                placeholder="Enter your name"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="sellerEmail">Email address *</label>
+              <input
+                type="email"
+                id="sellerEmail"
+                name="sellerEmail"
+                placeholder="you@example.com"
+                required
+              >
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- SUBMIT -->
+        <div class="seller-submit-area">
+
+          <p>
+            By submitting, you confirm that the product details
+            and images you provide are accurate.
+          </p>
+
+          <button type="submit" class="primary-btn" id="sellerSubmitBtn">
+            Submit your listing ↗
+          </button>
+
+          <p id="sellerFormMessage" aria-live="polite"></p>
+
+        </div>
+
+      </form>
+
+    </section>
+
+    <!-- SELLER REMINDER -->
+    <section class="impact-section">
+      <span class="eyebrow">THE REWEAR PROMISE</span>
+      <h2>Good fashion<br>deserves another life.</h2>
+      <p>
+        Every piece passed on is another opportunity
+        for someone to discover their own style.
+      </p>
+      <div class="impact-stats">
+        <div><strong>♡</strong><span>Share your style</span></div>
+        <div><strong>✧</strong><span>Pass it forward</span></div>
+        <div><strong>♧</strong><span>Choose thoughtfully</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">rewear<span>.</span></a>
+        <p>Your style. Your story. A second life.</p>
+        <small>Fashion deserves another chapter.</small>
+      </div>
+
+      <div>
+        <h4>Discover</h4>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop all</a>
+        <a href="index.html#aesthetics">Find your aesthetic</a>
+      </div>
+
+      <div>
+        <h4>Popular edits</h4>
+        <a href="shop.html">Streetwear</a>
+        <a href="shop.html">Party Nights</a>
+        <a href="shop.html">The CEO Edit</a>
+        <a href="shop.html">Quiet Luxury</a>
+      </div>
+
+      <div>
+        <h4>ReWear</h4>
+        <a href="sell.html">Sell with us</a>
+        <a href="index.html">Our story</a>
+        <a href="index.html">How it works</a>
+      </div>
+
+      <div>
+        <h4>Your space</h4>
+        <a href="#" id="footerAccount">My account</a>
+        <a href="#" id="footerWishlist">My wishlist</a>
+        <a href="cart.html" id="footerBag">Shopping bag</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 ReWear. Made for another life.</span>
+      <span>Thoughtful style, always. ✧</span>
+    </div>
+
+  </footer>
+
+  <!-- MODALS AND NOTIFICATIONS -->
+  <div id="modalContainer"></div>
+  <div id="toastContainer"></div>
+
+  <!-- SHARED JAVASCRIPT -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>

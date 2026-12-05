@@ -1,0 +1,541 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review your ReWear shopping bag and complete your order.">
+  <meta name="theme-color" content="#f7f3fa">
+
+  <title>Shopping Bag | ReWear</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    ✦ Your next favourite is waiting. Make it yours.
+  </div>
+
+  <!-- HEADER -->
+  <header class="main-header">
+
+    <div class="header-main">
+
+      <button class="mobile-menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+
+      <a href="index.html" class="logo" id="homeLogo">
+        rewear<span>.</span>
+      </a>
+
+      <form class="search-container" id="searchForm">
+        <input
+          id="productSearch"
+          type="search"
+          placeholder="Search outfits, brands, aesthetics and more..."
+          autocomplete="off"
+        >
+        <button type="submit" id="searchSubmit" aria-label="Search">⌕</button>
+      </form>
+
+      <div class="header-actions">
+
+        <button class="header-action" id="loginBtn">
+          <span class="action-icon">♙</span>
+          <span>Account</span>
+        </button>
+
+        <button class="header-action" id="wishlistBtn">
+          <span class="action-icon">♡</span>
+          <span>Wishlist</span>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="header-action" id="cartBtn">
+          <span class="action-icon">♧</span>
+          <span>Bag</span>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="main-nav" id="navLinks">
+      <a href="shop.html" class="nav-link">Women</a>
+      <a href="shop.html" class="nav-link">Men</a>
+      <a href="shop.html" class="nav-link">Kids</a>
+      <a href="shop.html" class="nav-link">Babies</a>
+      <a href="shop.html" class="nav-link">Unisex</a>
+      <a href="shop.html" class="nav-link">Footwear</a>
+      <a href="shop.html" class="nav-link">Bags & Accessories</a>
+      <a href="shop.html" class="nav-link">Jewellery</a>
+      <a href="shop.html" class="nav-link">Beauty</a>
+      <a href="shop.html" class="nav-link">Watches</a>
+      <a href="sell.html" class="nav-link sell-nav-btn">Sell with us ↗</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- PAGE INTRO -->
+    <section class="cart-page-intro section-padding">
+
+      <div>
+        <span class="eyebrow">A FEW GOOD FINDS</span>
+        <h1>Your shopping bag<span>.</span></h1>
+        <p>Almost yours. Take one last look at your lovely finds.</p>
+      </div>
+
+      <a href="shop.html" class="text-link">
+        ← Continue shopping
+      </a>
+
+    </section>
+
+    <!-- CHECKOUT PROGRESS -->
+    <section class="checkout-progress section-padding">
+
+      <div class="checkout-step active">
+        <span>01</span>
+        <div>
+          <strong>Your bag</strong>
+          <small>Review your finds</small>
+        </div>
+      </div>
+
+      <div class="checkout-progress-line"></div>
+
+      <div class="checkout-step">
+        <span>02</span>
+        <div>
+          <strong>Delivery</strong>
+          <small>Address details</small>
+        </div>
+      </div>
+
+      <div class="checkout-progress-line"></div>
+
+      <div class="checkout-step">
+        <span>03</span>
+        <div>
+          <strong>Payment</strong>
+          <small>Complete your order</small>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CART CONTENT -->
+    <section class="cart-content-section section-padding">
+
+      <div class="cart-layout">
+
+        <!-- CART ITEMS -->
+        <div class="cart-items-column">
+
+          <div class="cart-section-heading">
+            <div>
+              <h2>Your finds</h2>
+              <p id="cartItemCount">Your bag is waiting for something lovely.</p>
+            </div>
+          </div>
+
+          <!-- JavaScript will render cart products here -->
+          <div id="cartItemsContainer" class="cart-items-container">
+
+            <div class="cart-empty-state" id="cartEmptyState">
+
+              <span class="empty-bag-icon">♡</span>
+
+              <h3>Your bag is feeling a little empty.</h3>
+
+              <p>
+                There are plenty of lovely finds waiting
+                to become part of your story.
+              </p>
+
+              <a href="shop.html" class="primary-btn">
+                Explore the collection ↗
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- SHOPPING NOTE -->
+          <div class="cart-note">
+            <span>✧</span>
+            <div>
+              <strong>Every find is a little different.</strong>
+              <p>
+                ReWear brings unique pre-loved pieces together.
+                Your next favourite deserves another story.
+              </p>
+            </div>
+          </div>
+
+          <!-- COUPON -->
+          <div class="coupon-section">
+
+            <div>
+              <h3>Have a little something extra?</h3>
+              <p>Enter a discount code if you have one.</p>
+            </div>
+
+            <form id="couponForm" class="coupon-form">
+
+              <input
+                type="text"
+                id="couponCode"
+                placeholder="Enter coupon code"
+                autocomplete="off"
+              >
+
+              <button type="submit" class="secondary-btn">
+                Apply
+              </button>
+
+            </form>
+
+            <p id="couponMessage" aria-live="polite"></p>
+
+          </div>
+
+        </div>
+
+        <!-- ORDER SUMMARY -->
+        <aside class="order-summary">
+
+          <div class="order-summary-heading">
+            <span class="eyebrow">THE FINAL DETAILS</span>
+            <h2>Order summary</h2>
+          </div>
+
+          <div class="summary-line">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₹0</strong>
+          </div>
+
+          <div class="summary-line">
+            <span>Discount</span>
+            <strong id="cartDiscount">₹0</strong>
+          </div>
+
+          <div class="summary-line">
+            <span>Delivery</span>
+            <strong id="cartDelivery">Calculated at checkout</strong>
+          </div>
+
+          <div class="summary-divider"></div>
+
+          <div class="summary-line total-line">
+            <span>Total amount</span>
+            <strong id="cartTotal">₹0</strong>
+          </div>
+
+          <p class="summary-note">
+            Your final total will be confirmed before placing your order.
+          </p>
+
+          <a href="#deliverySection" class="primary-btn checkout-btn">
+            Continue to checkout ↗
+          </a>
+
+          <div class="summary-benefits">
+            <p>♡ Thoughtful fashion choices</p>
+            <p>✧ Unique pre-loved finds</p>
+            <p>♧ A wardrobe with more stories</p>
+          </div>
+
+        </aside>
+
+      </div>
+
+    </section>
+
+    <!-- DELIVERY DETAILS -->
+    <section class="delivery-section section-padding" id="deliverySection">
+
+      <div class="delivery-heading">
+        <span class="eyebrow">THE NEXT STEP</span>
+        <h2>Where should we send your finds?</h2>
+        <p>Enter your delivery details to continue.</p>
+      </div>
+
+      <form id="checkoutForm" class="checkout-form">
+
+        <!-- CONTACT DETAILS -->
+        <div class="checkout-form-group">
+
+          <h3>01. Contact information</h3>
+
+          <div class="checkout-form-grid">
+
+            <div class="form-field">
+              <label for="checkoutName">Full name *</label>
+              <input
+                type="text"
+                id="checkoutName"
+                name="name"
+                placeholder="Enter your full name"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="checkoutEmail">Email address *</label>
+              <input
+                type="email"
+                id="checkoutEmail"
+                name="email"
+                placeholder="you@example.com"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="checkoutPhone">Mobile number *</label>
+              <input
+                type="tel"
+                id="checkoutPhone"
+                name="phone"
+                placeholder="10-digit mobile number"
+                pattern="[6-9][0-9]{9}"
+                required
+              >
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- ADDRESS -->
+        <div class="checkout-form-group">
+
+          <h3>02. Delivery address</h3>
+
+          <div class="checkout-form-grid">
+
+            <div class="form-field full-width">
+              <label for="checkoutAddress">House / Flat / Street address *</label>
+              <textarea
+                id="checkoutAddress"
+                name="address"
+                rows="3"
+                placeholder="Enter your complete address"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-field">
+              <label for="checkoutCity">City *</label>
+              <input
+                type="text"
+                id="checkoutCity"
+                name="city"
+                placeholder="Enter city"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="checkoutState">State *</label>
+              <input
+                type="text"
+                id="checkoutState"
+                name="state"
+                placeholder="Enter state"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="checkoutPincode">PIN code *</label>
+              <input
+                type="text"
+                id="checkoutPincode"
+                name="pincode"
+                placeholder="6-digit PIN code"
+                pattern="[0-9]{6}"
+                required
+              >
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PAYMENT -->
+        <div class="checkout-form-group">
+
+          <h3>03. Payment method</h3>
+
+          <div class="payment-options">
+
+            <label class="payment-option">
+
+              <input
+                type="radio"
+                name="paymentMethod"
+                value="COD"
+                checked
+              >
+
+              <span class="payment-option-content">
+                <strong>Cash on Delivery</strong>
+                <small>Pay when your order arrives.</small>
+              </span>
+
+              <span class="payment-symbol">₹</span>
+
+            </label>
+
+            <label class="payment-option">
+
+              <input
+                type="radio"
+                name="paymentMethod"
+                value="UPI"
+              >
+
+              <span class="payment-option-content">
+                <strong>UPI</strong>
+                <small>Pay using your UPI app.</small>
+              </span>
+
+              <span class="payment-symbol">↗</span>
+
+            </label>
+
+            <label class="payment-option">
+
+              <input
+                type="radio"
+                name="paymentMethod"
+                value="Card"
+              >
+
+              <span class="payment-option-content">
+                <strong>Credit / Debit Card</strong>
+                <small>Use your preferred payment card.</small>
+              </span>
+
+              <span class="payment-symbol">▣</span>
+
+            </label>
+
+          </div>
+
+        </div>
+
+        <!-- ORDER SUBMISSION -->
+        <div class="place-order-section">
+
+          <div>
+            <span class="eyebrow">READY FOR ANOTHER STORY?</span>
+            <h3>Complete your order.</h3>
+            <p>Review your details before placing your order.</p>
+          </div>
+
+          <button
+            type="submit"
+            class="primary-btn place-order-btn"
+            id="placeOrderBtn"
+          >
+            Place order ↗
+          </button>
+
+          <p id="checkoutMessage" aria-live="polite"></p>
+
+        </div>
+
+      </form>
+
+    </section>
+
+    <!-- CONTINUE SHOPPING -->
+    <section class="continue-shopping-banner section-padding">
+
+      <span class="eyebrow">STILL EXPLORING?</span>
+
+      <h2>There's more to discover.</h2>
+
+      <p>
+        From everyday essentials to statement pieces,
+        find something that feels like you.
+      </p>
+
+      <a href="shop.html" class="secondary-btn">
+        Back to shopping ↗
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">rewear<span>.</span></a>
+        <p>Your style. Your story. A second life.</p>
+        <small>Fashion deserves another chapter.</small>
+      </div>
+
+      <div>
+        <h4>Discover</h4>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop all</a>
+        <a href="index.html#aesthetics">Find your aesthetic</a>
+      </div>
+
+      <div>
+        <h4>Popular edits</h4>
+        <a href="shop.html">Streetwear</a>
+        <a href="shop.html">Party Nights</a>
+        <a href="shop.html">The CEO Edit</a>
+        <a href="shop.html">Quiet Luxury</a>
+      </div>
+
+      <div>
+        <h4>ReWear</h4>
+        <a href="sell.html">Sell with us</a>
+        <a href="index.html">Our story</a>
+        <a href="index.html">How it works</a>
+      </div>
+
+      <div>
+        <h4>Your space</h4>
+        <a href="#" id="footerAccount">My account</a>
+        <a href="#" id="footerWishlist">My wishlist</a>
+        <a href="cart.html" id="footerBag">Shopping bag</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 ReWear. Made for another life.</span>
+      <span>Thoughtful style, always. ✧</span>
+    </div>
+
+  </footer>
+
+  <!-- MODALS AND NOTIFICATIONS -->
+  <div id="modalContainer"></div>
+  <div id="toastContainer"></div>
+
+  <!-- SHARED JAVASCRIPT -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>

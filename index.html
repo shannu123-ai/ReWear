@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ReWear - Discover pre-loved fashion, footwear, jewellery, beauty and lifestyle treasures. Give beautiful things another life.">
+    <meta name="theme-color" content="#f7f3fa">
+
+    <title>ReWear | Fashion Deserves Another Life</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css?v=2">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>Give beautiful things a second life ✨ Discover something lovely for less.</p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="header-main">
+
+            <button class="mobile-menu-btn" id="menuToggle" aria-label="Open menu">
+                ☰
+            </button>
+
+            <a href="#home" class="logo" id="homeLogo">
+                rewear<span>.</span>
+            </a>
+
+            <!-- SEARCH BAR -->
+            <form class="search-container" id="searchForm">
+                <input
+                    type="search"
+                    id="productSearch"
+                    placeholder="Search clothes, makeup, perfumes, jewellery..."
+                    autocomplete="off"
+                >
+                <button type="submit" id="searchSubmit" aria-label="Search">
+                    ⌕
+                </button>
+            </form>
+
+            <!-- HEADER ACTIONS -->
+            <div class="header-actions">
+
+                <button class="header-action" id="loginBtn">
+                    <span class="action-icon">♙</span>
+                    <span>Account</span>
+                </button>
+
+                <button class="header-action" id="wishlistBtn">
+                    <span class="action-icon">♡</span>
+                    <span>Wishlist</span>
+                    <span class="count-badge" id="wishlistCount">0</span>
+                </button>
+
+                <button class="header-action" id="cartBtn">
+                    <span class="action-icon">♧</span>
+                    <span>Bag</span>
+                    <span class="count-badge" id="cartCount">0</span>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MAIN NAVIGATION -->
+        <nav class="main-nav" id="navLinks">
+
+            <!-- WOMEN -->
+            <div class="nav-item">
+                <button class="nav-link" data-audience="Women">Women</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Westernwear</h4>
+                        <a href="#" data-category="Tops">Tops</a>
+                        <a href="#" data-category="T-Shirts">T-shirts</a>
+                        <a href="#" data-category="Dresses">Dresses</a>
+                        <a href="#" data-category="Jeans">Jeans</a>
+                        <a href="#" data-category="Trousers">Trousers</a>
+                        <a href="#" data-category="Skirts">Skirts</a>
+                        <a href="#" data-category="Jumpsuits">Jumpsuits</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Ethnicwear</h4>
+                        <a href="#" data-category="Kurtis">Kurtis</a>
+                        <a href="#" data-category="Sarees">Sarees</a>
+                        <a href="#" data-category="Lehengas">Lehengas</a>
+                        <a href="#" data-category="Ethnic Sets">Ethnic Sets</a>
+                        <a href="#" data-category="Gowns">Gowns</a>
+                        <a href="#" data-category="Festivewear">Festivewear</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>More fashion</h4>
+                        <a href="#" data-category="Activewear">Activewear</a>
+                        <a href="#" data-category="Sleepwear">Sleepwear</a>
+                        <a href="#" data-category="Innerwear">Innerwear</a>
+                        <a href="#" data-category="Jackets">Jackets</a>
+                        <a href="#" data-category="Sweaters">Sweaters</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Complete your look</h4>
+                        <a href="#" data-category="Heels">Heels</a>
+                        <a href="#" data-category="Handbags">Handbags</a>
+                        <a href="#" data-category="Jewellery">Jewellery</a>
+                        <a href="#" data-category="Watches">Watches</a>
+                        <a href="#" data-category="Sunglasses">Sunglasses</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- MEN -->
+            <div class="nav-item">
+                <button class="nav-link" data-audience="Men">Men</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Clothing</h4>
+                        <a href="#" data-category="Shirts">Shirts</a>
+                        <a href="#" data-category="T-Shirts">T-shirts</a>
+                        <a href="#" data-category="Jeans">Jeans</a>
+                        <a href="#" data-category="Trousers">Trousers</a>
+                        <a href="#" data-category="Shorts">Shorts</a>
+                        <a href="#" data-category="Jackets">Jackets</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Collections</h4>
+                        <a href="#" data-category="Ethnicwear">Ethnicwear</a>
+                        <a href="#" data-category="Activewear">Activewear</a>
+                        <a href="#" data-category="Sleepwear">Sleepwear</a>
+                        <a href="#" data-category="Innerwear">Innerwear</a>
+                        <a href="#" data-category="Hoodies">Hoodies</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Footwear</h4>
+                        <a href="#" data-category="Sneakers">Sneakers</a>
+                        <a href="#" data-category="Formal Shoes">Formal Shoes</a>
+                        <a href="#" data-category="Loafers">Loafers</a>
+                        <a href="#" data-category="Sandals">Sandals</a>
+                        <a href="#" data-category="Sports Shoes">Sports Shoes</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Accessories</h4>
+                        <a href="#" data-category="Watches">Watches</a>
+                        <a href="#" data-category="Wallets">Wallets</a>
+                        <a href="#" data-category="Belts">Belts</a>
+                        <a href="#" data-category="Sunglasses">Sunglasses</a>
+                        <a href="#" data-category="Perfumes">Perfumes</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- KIDS -->
+            <div class="nav-item">
+                <button class="nav-link" data-audience="Kids">Kids</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Boys</h4>
+                        <a href="#" data-category="Boys Clothing">Clothing</a>
+                        <a href="#" data-category="Boys T-Shirts">T-shirts</a>
+                        <a href="#" data-category="Boys Jeans">Jeans</a>
+                        <a href="#" data-category="Boys Footwear">Footwear</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Girls</h4>
+                        <a href="#" data-category="Girls Clothing">Clothing</a>
+                        <a href="#" data-category="Girls Dresses">Dresses</a>
+                        <a href="#" data-category="Girls Ethnicwear">Ethnicwear</a>
+                        <a href="#" data-category="Girls Footwear">Footwear</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Collections</h4>
+                        <a href="#" data-category="Schoolwear">Schoolwear</a>
+                        <a href="#" data-category="Partywear">Partywear</a>
+                        <a href="#" data-category="Sportswear">Sportswear</a>
+                        <a href="#" data-category="Winterwear">Winterwear</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Accessories</h4>
+                        <a href="#" data-category="Kids Bags">Bags</a>
+                        <a href="#" data-category="Kids Watches">Watches</a>
+                        <a href="#" data-category="Kids Accessories">Accessories</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- BABIES -->
+            <div class="nav-item">
+                <button class="nav-link" data-audience="Babies">Babies</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Baby clothing</h4>
+                        <a href="#" data-category="Onesies">Onesies</a>
+                        <a href="#" data-category="Rompers">Rompers</a>
+                        <a href="#" data-category="Baby Sets">Baby Sets</a>
+                        <a href="#" data-category="Baby Dresses">Baby Dresses</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Baby essentials</h4>
+                        <a href="#" data-category="Baby Sleepwear">Sleepwear</a>
+                        <a href="#" data-category="Baby Winterwear">Winterwear</a>
+                        <a href="#" data-category="Baby Footwear">Footwear</a>
+                        <a href="#" data-category="Baby Accessories">Accessories</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- UNISEX -->
+            <div class="nav-item">
+                <button class="nav-link" data-audience="Unisex">Unisex</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Everyday fashion</h4>
+                        <a href="#" data-category="Oversized T-Shirts">Oversized T-shirts</a>
+                        <a href="#" data-category="Hoodies">Hoodies</a>
+                        <a href="#" data-category="Sweatshirts">Sweatshirts</a>
+                        <a href="#" data-category="Joggers">Joggers</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Streetwear</h4>
+                        <a href="#" data-category="Streetwear">Streetwear</a>
+                        <a href="#" data-category="Sneakers">Sneakers</a>
+                        <a href="#" data-category="Backpacks">Backpacks</a>
+                        <a href="#" data-category="Caps">Caps</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- FOOTWEAR -->
+            <div class="nav-item">
+                <button class="nav-link" data-department="Footwear">Footwear</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Women's footwear</h4>
+                        <a href="#" data-category="Heels">Heels</a>
+                        <a href="#" data-category="Flats">Flats</a>
+                        <a href="#" data-category="Sandals">Sandals</a>
+                        <a href="#" data-category="Boots">Boots</a>
+                        <a href="#" data-category="Sneakers">Sneakers</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Men's footwear</h4>
+                        <a href="#" data-category="Formal Shoes">Formal Shoes</a>
+                        <a href="#" data-category="Loafers">Loafers</a>
+                        <a href="#" data-category="Sports Shoes">Sports Shoes</a>
+                        <a href="#" data-category="Casual Shoes">Casual Shoes</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>More footwear</h4>
+                        <a href="#" data-category="Boots">Boots</a>
+                        <a href="#" data-category="Slides">Slides</a>
+                        <a href="#" data-category="Flip Flops">Flip Flops</a>
+                        <a href="#" data-category="Kids Footwear">Kids Footwear</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- BAGS AND ACCESSORIES -->
+            <div class="nav-item">
+                <button class="nav-link" data-department="Accessories">Accessories</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Bags</h4>
+                        <a href="#" data-category="Handbags">Handbags</a>
+                        <a href="#" data-category="Sling Bags">Sling Bags</a>
+                        <a href="#" data-category="Shoulder Bags">Shoulder Bags</a>
+                        <a href="#" data-category="Backpacks">Backpacks</a>
+                        <a href="#" data-category="Clutches">Clutches</a>
+                        <a href="#" data-category="Wallets">Wallets</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Fashion accessories</h4>
+                        <a href="#" data-category="Sunglasses">Sunglasses</a>
+                        <a href="#" data-category="Belts">Belts</a>
+                        <a href="#" data-category="Caps">Caps</a>
+                        <a href="#" data-category="Scarves">Scarves</a>
+                        <a href="#" data-category="Hair Accessories">Hair Accessories</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- JEWELLERY -->
+            <div class="nav-item">
+                <button class="nav-link" data-department="Jewellery">Jewellery</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Jewellery</h4>
+                        <a href="#" data-category="Earrings">Earrings</a>
+                        <a href="#" data-category="Necklaces">Necklaces</a>
+                        <a href="#" data-category="Pendants">Pendants</a>
+                        <a href="#" data-category="Bracelets">Bracelets</a>
+                        <a href="#" data-category="Bangles">Bangles</a>
+                        <a href="#" data-category="Rings">Rings</a>
+                        <a href="#" data-category="Anklets">Anklets</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Collections</h4>
+                        <a href="#" data-category="Traditional Jewellery">Traditional Jewellery</a>
+                        <a href="#" data-category="Fashion Jewellery">Fashion Jewellery</a>
+                        <a href="#" data-category="Minimal Jewellery">Minimal Jewellery</a>
+                        <a href="#" data-category="Statement Jewellery">Statement Jewellery</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- BEAUTY AND MAKEUP -->
+            <div class="nav-item">
+                <button class="nav-link" data-department="Beauty & Makeup">Beauty</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Makeup</h4>
+                        <a href="#" data-category="Lipsticks">Lipsticks</a>
+                        <a href="#" data-category="Lip Gloss">Lip Gloss</a>
+                        <a href="#" data-category="Foundation">Foundation</a>
+                        <a href="#" data-category="Concealer">Concealer</a>
+                        <a href="#" data-category="Blush">Blush</a>
+                        <a href="#" data-category="Highlighter">Highlighter</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Eye makeup</h4>
+                        <a href="#" data-category="Eyeshadow">Eyeshadow</a>
+                        <a href="#" data-category="Eyeliner">Eyeliner</a>
+                        <a href="#" data-category="Mascara">Mascara</a>
+                        <a href="#" data-category="Eyebrow Products">Eyebrow Products</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Beauty tools</h4>
+                        <a href="#" data-category="Makeup Brushes">Makeup Brushes</a>
+                        <a href="#" data-category="Beauty Blenders">Beauty Blenders</a>
+                        <a href="#" data-category="Makeup Organisers">Makeup Organisers</a>
+                        <a href="#" data-category="Beauty Accessories">Beauty Accessories</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- PERFUMES -->
+            <div class="nav-item">
+                <button class="nav-link" data-department="Perfumes & Fragrances">Perfumes</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Fragrances</h4>
+                        <a href="#" data-category="Women's Perfumes">Women's Perfumes</a>
+                        <a href="#" data-category="Men's Perfumes">Men's Perfumes</a>
+                        <a href="#" data-category="Unisex Perfumes">Unisex Perfumes</a>
+                        <a href="#" data-category="Luxury Fragrances">Luxury Fragrances</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Body fragrances</h4>
+                        <a href="#" data-category="Body Mists">Body Mists</a>
+                        <a href="#" data-category="Deodorants">Deodorants</a>
+                        <a href="#" data-category="Fragrance Sets">Fragrance Sets</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- WATCHES -->
+            <div class="nav-item">
+                <button class="nav-link" data-department="Watches">Watches</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Watches</h4>
+                        <a href="#" data-category="Women's Watches">Women's Watches</a>
+                        <a href="#" data-category="Men's Watches">Men's Watches</a>
+                        <a href="#" data-category="Unisex Watches">Unisex Watches</a>
+                        <a href="#" data-category="Analog Watches">Analog Watches</a>
+                    </div>
+
+                    <div class="mega-column">
+                        <h4>Smart accessories</h4>
+                        <a href="#" data-category="Smartwatches">Smartwatches</a>
+                        <a href="#" data-category="Watch Straps">Watch Straps</a>
+                        <a href="#" data-category="Watch Accessories">Watch Accessories</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- LIFESTYLE -->
+            <div class="nav-item">
+                <button class="nav-link" data-department="Lifestyle & Personal Accessories">Lifestyle</button>
+
+                <div class="mega-menu">
+
+                    <div class="mega-column">
+                        <h4>Lifestyle</h4>
+                        <a href="#" data-category="Travel Accessories">Travel Accessories</a>
+                        <a href="#" data-category="Home Accessories">Home Accessories</a>
+                        <a href="#" data-category="Personal Accessories">Personal Accessories</a>
+                        <a href="#" data-category="Gift Sets">Gift Sets</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <a href="sell.html" class="nav-link sell-nav-btn">Sell with us</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">PRE-LOVED. RE-LOVED.</span>
+
+                <h1>Good style.<br><em>Second chances.</em></h1>
+
+                <p>
+                    Discover fashion worth loving again.
+                    Explore clothing, footwear, jewellery, beauty and
+                    lifestyle finds that deserve another story.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="primary-btn" id="heroShopBtn">
+                        Explore collection →
+                    </button>
+
+                    <a href="sell.html" class="secondary-btn">
+                        Sell your style
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span>✦</span> A more thoughtful way to shop
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85"
+                    alt="Fashion collection"
+                >
+
+                <div class="hero-floating-card">
+                    <span>♡</span>
+                    <div>
+                        <strong>Style, reimagined.</strong>
+                        <small>Find your next favourite.</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- DEPARTMENTS -->
+        <section class="department-section section-padding" id="departments">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">FIND YOUR STYLE</span>
+                    <h2>Explore every department</h2>
+                    <p>From everyday fashion to the little finishing touches.</p>
+                </div>
+
+                <button class="text-link" id="viewAllDepartments">
+                    View everything →
+                </button>
+
+            </div>
+
+
+            <div class="department-grid">
+
+                <button class="department-card" data-department="Women">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Women's fashion">
+                    <span>Women</span>
+                </button>
+
+                <button class="department-card" data-department="Men">
+                    <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=600&q=80" alt="Men's fashion">
+                    <span>Men</span>
+                </button>
+
+                <button class="department-card" data-department="Kids">
+                    <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=600&q=80" alt="Kids fashion">
+                    <span>Kids</span>
+                </button>
+
+                <button class="department-card" data-department="Babies">
+                    <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=600&q=80" alt="Baby fashion">
+                    <span>Babies</span>
+                </button>
+
+                <button class="department-card" data-department="Unisex">
+                    <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=600&q=80" alt="Unisex fashion">
+                    <span>Unisex</span>
+                </button>
+
+                <button class="department-card" data-department="Footwear">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Footwear">
+                    <span>Footwear</span>
+                </button>
+
+                <button class="department-card" data-department="Accessories">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80" alt="Fashion accessories">
+                    <span>Bags & Accessories</span>
+                </button>
+
+                <button class="department-card" data-department="Jewellery">
+                    <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=600&q=80" alt="Jewellery">
+                    <span>Jewellery</span>
+                </button>
+
+                <button class="department-card" data-department="Beauty & Makeup">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80" alt="Beauty and makeup">
+                    <span>Beauty & Makeup</span>
+                </button>
+
+                <button class="department-card" data-department="Perfumes & Fragrances">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80" alt="Perfumes">
+                    <span>Perfumes & Fragrances</span>
+                </button>
+
+                <button class="department-card" data-department="Watches">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Watches">
+                    <span>Watches</span>
+                </button>
+
+                <button class="department-card" data-department="Lifestyle & Personal Accessories">
+                    <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80" alt="Lifestyle accessories">
+                    <span>Lifestyle</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- EDITORIAL BANNER -->
+        <section class="editorial-banner">
+
+            <div class="editorial-content">
+
+                <span class="eyebrow">THE ART OF REWEARING</span>
+
+                <h2>More style.<br>Less waste.</h2>
+
+                <p>Beautiful finds deserve another chapter.</p>
+
+                <button class="primary-btn" id="editorialShopBtn">
+                    Discover pre-loved finds →
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SHOP CATALOGUE -->
+        <section class="catalogue-section section-padding" id="shop">
+
+            <div class="section-heading catalogue-heading">
+
+                <div>
+                    <span class="eyebrow">THE REWEAR COLLECTION</span>
+                    <h2>Find your next favourite</h2>
+                    <p>Discover thousands of pre-loved fashion and lifestyle finds.</p>
+                </div>
+
+                <div class="catalogue-meta">
+                    <span id="productCount">Loading collection...</span>
+                </div>
+
+            </div>
+
+
+            <!-- QUICK CATEGORY LINKS -->
+            <div class="quick-category-links" id="quickCategoryLinks">
+
+                <button class="quick-category active" data-quick="All">All items</button>
+
+                <button class="quick-category" data-quick="New Arrivals">New arrivals</button>
+
+                <button class="quick-category" data-quick="Clothing">Clothing</button>
+
+                <button class="quick-category" data-quick="Footwear">Footwear</button>
+
+                <button class="quick-category" data-quick="Accessories">Accessories</button>
+
+                <button class="quick-category" data-quick="Jewellery">Jewellery</button>
+
+                <button class="quick-category" data-quick="Beauty & Makeup">Beauty</button>
+
+                <button class="quick-category" data-quick="Perfumes & Fragrances">Perfumes</button>
+
+                <button class="quick-category" data-quick="Watches">Watches</button>
+
+            </div>
+
+
+
+            <!-- CATALOGUE LAYOUT -->
+            <div class="catalogue-layout">
+
+
+                <!-- FILTER SIDEBAR -->
+                <aside class="filter-sidebar" id="filterSidebar">
+
+                    <div class="filter-heading">
+                        <h3>Filters</h3>
+                        <button id="clearFilters" class="clear-filter-btn">Clear all</button>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="audienceFilter">Department</label>
+
+                        <select id="audienceFilter">
+                            <option value="">All departments</option>
+                            <option value="Women">Women</option>
+                            <option value="Men">Men</option>
+                            <option value="Kids">Kids</option>
+                            <option value="Babies">Babies</option>
+                            <option value="Unisex">Unisex</option>
+                            <option value="Footwear">Footwear</option>
+                            <option value="Accessories">Accessories</option>
+                            <option value="Jewellery">Jewellery</option>
+                            <option value="Beauty & Makeup">Beauty & Makeup</option>
+                            <option value="Perfumes & Fragrances">Perfumes & Fragrances</option>
+                            <option value="Watches">Watches</option>
+                            <option value="Lifestyle & Personal Accessories">Lifestyle</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="categoryFilter">Category</label>
+
+                        <select id="categoryFilter">
+                            <option value="">All categories</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="brandFilter">Brand</label>
+
+                        <select id="brandFilter">
+                            <option value="">All brands</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="sizeFilter">Size</label>
+
+                        <select id="sizeFilter">
+                            <option value="">All sizes</option>
+                            <option value="XS">XS</option>
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                            <option value="XXL">XXL</option>
+                            <option value="Free Size">Free Size</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="colourFilter">Colour</label>
+
+                        <select id="colourFilter">
+                            <option value="">All colours</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="conditionFilter">Condition</label>
+
+                        <select id="conditionFilter">
+                            <option value="">All conditions</option>
+                            <option value="New with Tags">New with Tags</option>
+                            <option value="Like New">Like New</option>
+                            <option value="Good">Good</option>
+                            <option value="Gently Used">Gently Used</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="seasonFilter">Season</label>
+
+                        <select id="seasonFilter">
+                            <option value="">All seasons</option>
+                            <option value="Summer">Summer</option>
+                            <option value="Winter">Winter</option>
+                            <option value="Monsoon">Monsoon</option>
+                            <option value="All Season">All Season</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="ageFilter">Age group</label>
+
+                        <select id="ageFilter">
+                            <option value="">All ages</option>
+                            <option value="Newborn 0–3 months">Newborn 0–3 months</option>
+                            <option value="Infant 3–6 months">Infant 3–6 months</option>
+                            <option value="Infant 6–12 months">Infant 6–12 months</option>
+                            <option value="Toddler 1–2 years">Toddler 1–2 years</option>
+                            <option value="Toddler 2–4 years">Toddler 2–4 years</option>
+                            <option value="Kids 5–8 years">Kids 5–8 years</option>
+                            <option value="Older Kids 9–12 years">Older Kids 9–12 years</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="minPrice">Minimum price (₹)</label>
+                        <input type="number" id="minPrice" min="0" placeholder="0">
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="maxPrice">Maximum price (₹)</label>
+                        <input type="number" id="maxPrice" min="0" placeholder="No limit">
+                    </div>
+
+
+                    <button class="primary-btn apply-filter-btn" id="applyFilters">
+                        Apply filters
+                    </button>
+
+                </aside>
+
+
+
+                <!-- PRODUCTS AREA -->
+                <div class="products-area">
+
+
+                    <div class="products-toolbar">
+
+                        <button class="mobile-filter-btn" id="mobileFilterBtn">
+                            ☷ Filters
+                        </button>
+
+                        <div class="active-filter-label" id="activeCollection">
+                            All products
+                        </div>
+
+                        <div class="sort-container">
+
+                            <label for="sortFilter">Sort by:</label>
+
+                            <select id="sortFilter">
+                                <option value="recommended">Recommended</option>
+                                <option value="newest">Newest arrivals</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="name">Name: A to Z</option>
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- PRODUCT GRID -->
+                    <div class="product-grid" id="productGrid">
+
+                        <div class="loading-message">
+                            Preparing your collection...
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- EMPTY STATE -->
+                    <div class="empty-state" id="noProductsMessage" hidden>
+
+                        <span>♡</span>
+
+                        <h3>No products found</h3>
+
+                        <p>Try changing your search or filters.</p>
+
+                        <button class="primary-btn" id="emptyClearBtn">
+                            Clear filters
+                        </button>
+
+                    </div>
+
+
+
+                    <!-- PAGINATION -->
+                    <div class="pagination" id="pagination"></div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SELL WITH REWEAR -->
+        <section class="sell-banner section-padding" id="sell">
+
+            <div class="sell-banner-content">
+
+                <span class="eyebrow">YOUR WARDROBE HAS POTENTIAL</span>
+
+                <h2>Ready to pass on<br>something beautiful?</h2>
+
+                <p>
+                    List your pre-loved clothing, accessories, jewellery
+                    and more. Let someone else fall in love with them.
+                </p>
+
+                <a href="sell.html" class="primary-btn">
+                    Start your seller journey →
+                </a>
+
+            </div>
+
+
+            <div class="sell-banner-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=85"
+                    alt="Fashion collection"
+                >
+
+            </div>
+
+        </section>
+
+
+
+        <!-- HOW IT WORKS -->
+        <section class="how-section section-padding" id="how-it-works">
+
+            <div class="section-heading centered-heading">
+
+                <span class="eyebrow">SIMPLE. THOUGHTFUL. BEAUTIFUL.</span>
+
+                <h2>Every piece deserves a new story.</h2>
+
+                <p>A little change in the way we shop can make a difference.</p>
+
+            </div>
+
+
+            <div class="steps-grid">
+
+                <div class="step-card">
+
+                    <span class="step-number">01</span>
+
+                    <div class="step-icon">♡</div>
+
+                    <h3>Discover</h3>
+
+                    <p>
+                        Browse thousands of pre-loved fashion,
+                        beauty and lifestyle finds.
+                    </p>
+
+                </div>
+
+
+                <div class="step-card">
+
+                    <span class="step-number">02</span>
+
+                    <div class="step-icon">✧</div>
+
+                    <h3>Buy, sell or exchange</h3>
+
+                    <p>
+                        Give your favourite items a new home
+                        or discover something special.
+                    </p>
+
+                </div>
+
+
+                <div class="step-card">
+
+                    <span class="step-number">03</span>
+
+                    <div class="step-icon">♧</div>
+
+                    <h3>Rewear</h3>
+
+                    <p>
+                        Make thoughtful choices and let
+                        beautiful things live longer.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- IMPACT SECTION -->
+        <section class="impact-section section-padding" id="impact">
+
+            <div class="impact-content">
+
+                <span class="eyebrow">A MORE CONSCIOUS WARDROBE</span>
+
+                <h2>Every piece deserves<br>another story.</h2>
+
+                <p>
+                    ReWear celebrates thoughtful fashion by making it easier
+                    to discover, share and rehome pre-loved treasures.
+                </p>
+
+            </div>
+
+
+            <div class="impact-stat">
+
+                <span class="impact-icon">✿</span>
+
+                <strong id="impactCount">1,500+</strong>
+
+                <span>Styles to explore</span>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <div class="footer-main">
+
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    rewear<span>.</span>
+                </a>
+
+                <p>
+                    Fashion deserves another life.
+                    Discover, share and rewear.
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="#shop">Shop all</a>
+                <a href="#departments">Departments</a>
+                <a href="#how-it-works">How it works</a>
+                <a href="#impact">Our story</a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Sell with us</h4>
+
+                <a href="sell.html">List an item</a>
+                <a href="#" id="footerAccount">My account</a>
+                <a href="#" id="footerWishlist">My wishlist</a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>Stay connected</h4>
+
+                <p>Get updates on new finds and collections.</p>
+
+                <form id="newsletterForm" class="newsletter-form">
+
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Your email address"
+                        required
+                    >
+
+                    <button type="submit" aria-label="Subscribe">
+                        →
+                    </button>
+
+                </form>
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 ReWear. Fashion deserves another life.</p>
+
+            <p>Made with ♡ for a more thoughtful wardrobe.</p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- MODAL CONTAINER -->
+    <div id="modalContainer"></div>
+
+
+    <!-- TOAST NOTIFICATIONS -->
+    <div id="toastContainer" class="toast-container"></div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
+</body>
+</html>

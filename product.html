@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover product details and shop your favourite pre-loved fashion at ReWear.">
+  <meta name="theme-color" content="#f7f3fa">
+
+  <title>Product Details | ReWear</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    ✦ A little more style. A little less waste. Discover your next favourite.
+  </div>
+
+  <!-- HEADER -->
+  <header class="main-header">
+
+    <div class="header-main">
+
+      <button class="mobile-menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+
+      <a href="index.html" class="logo" id="homeLogo">
+        rewear<span>.</span>
+      </a>
+
+      <form class="search-container" id="searchForm">
+        <input
+          id="productSearch"
+          type="search"
+          placeholder="Search outfits, brands, aesthetics and more..."
+          autocomplete="off"
+        >
+        <button type="submit" id="searchSubmit" aria-label="Search">⌕</button>
+      </form>
+
+      <div class="header-actions">
+
+        <button class="header-action" id="loginBtn">
+          <span class="action-icon">♙</span>
+          <span>Account</span>
+        </button>
+
+        <button class="header-action" id="wishlistBtn">
+          <span class="action-icon">♡</span>
+          <span>Wishlist</span>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="header-action" id="cartBtn">
+          <span class="action-icon">♧</span>
+          <span>Bag</span>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="main-nav" id="navLinks">
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Women">Women</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Men">Men</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Kids">Kids</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Babies">Babies</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Unisex">Unisex</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Footwear">Footwear</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Accessories">Bags & Accessories</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Jewellery">Jewellery</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Beauty & Makeup">Beauty</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Watches">Watches</button>
+      </div>
+
+      <a href="sell.html" class="nav-link sell-nav-btn">Sell with us ↗</a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- BREADCRUMB -->
+    <section class="product-breadcrumb section-padding">
+      <a href="index.html">Home</a>
+      <span> / </span>
+      <a href="shop.html">Shop</a>
+      <span> / </span>
+      <span id="breadcrumbProduct">Product details</span>
+    </section>
+
+    <!-- PRODUCT DETAILS -->
+    <section class="product-details-section section-padding">
+
+      <div class="product-details-layout">
+
+        <!-- PRODUCT IMAGES -->
+        <div class="product-gallery">
+
+          <div class="product-main-image">
+            <img
+              id="detailProductImage"
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85"
+              alt="ReWear product"
+            >
+            <span class="product-image-badge" id="detailProductBadge">
+              Pre-loved find
+            </span>
+          </div>
+
+          <div class="product-thumbnail-row" id="productThumbnails">
+            <button class="product-thumbnail active" type="button">
+              <img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=300&q=80"
+                alt="Product view"
+              >
+            </button>
+          </div>
+
+        </div>
+
+        <!-- PRODUCT INFORMATION -->
+        <div class="product-information">
+
+          <span class="eyebrow" id="detailProductBrand">REWEAR COLLECTION</span>
+
+          <h1 id="detailProductName">Discover your next favourite.</h1>
+
+          <div class="product-rating">
+            <span>✧</span>
+            <span>Curated pre-loved fashion</span>
+          </div>
+
+          <div class="product-detail-price">
+            <strong id="detailProductPrice">₹0</strong>
+            <del id="detailOriginalPrice"></del>
+            <span id="detailDiscount"></span>
+          </div>
+
+          <p class="product-tax-note">
+            A special find, ready for another story.
+          </p>
+
+          <div class="product-detail-divider"></div>
+
+          <!-- SIZE SELECTION -->
+          <div class="product-option-group">
+            <div class="product-option-heading">
+              <label for="detailSize">Select size</label>
+              <span id="detailSizeValue">Choose your size</span>
+            </div>
+
+            <div class="product-size-options" id="detailSizeOptions">
+              <button type="button" class="size-option" data-size="XS">XS</button>
+              <button type="button" class="size-option" data-size="S">S</button>
+              <button type="button" class="size-option" data-size="M">M</button>
+              <button type="button" class="size-option" data-size="L">L</button>
+              <button type="button" class="size-option" data-size="XL">XL</button>
+            </div>
+          </div>
+
+          <!-- CONDITION -->
+          <div class="product-condition-box">
+            <span class="condition-icon">✧</span>
+            <div>
+              <strong>Pre-loved condition</strong>
+              <p id="detailCondition">Condition details will appear here.</p>
+            </div>
+          </div>
+
+          <!-- PRODUCT ACTIONS -->
+          <div class="product-detail-actions">
+
+            <button
+              class="primary-btn"
+              type="button"
+              id="detailAddToCart"
+            >
+              Add to bag ↗
+            </button>
+
+            <button
+              class="secondary-btn"
+              type="button"
+              id="detailWishlistBtn"
+              aria-label="Add to wishlist"
+            >
+              ♡
+            </button>
+
+          </div>
+
+          <p class="product-action-message" id="productActionMessage" aria-live="polite"></p>
+
+          <!-- PRODUCT DETAILS -->
+          <div class="product-information-block">
+
+            <h3>About this find</h3>
+            <p id="detailProductDescription">
+              Every ReWear piece has another story to tell.
+              Discover something special and make it yours.
+            </p>
+
+          </div>
+
+          <div class="product-information-block">
+
+            <h3>Product information</h3>
+
+            <div class="product-specifications">
+
+              <div>
+                <span>Brand</span>
+                <strong id="detailBrandValue">—</strong>
+              </div>
+
+              <div>
+                <span>Category</span>
+                <strong id="detailCategoryValue">—</strong>
+              </div>
+
+              <div>
+                <span>Colour</span>
+                <strong id="detailColourValue">—</strong>
+              </div>
+
+              <div>
+                <span>Size</span>
+                <strong id="detailSelectedSize">—</strong>
+              </div>
+
+              <div>
+                <span>Condition</span>
+                <strong id="detailConditionValue">—</strong>
+              </div>
+
+              <div>
+                <span>Season</span>
+                <strong id="detailSeasonValue">—</strong>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- REWEAR PROMISE -->
+          <div class="product-information-block product-promise">
+
+            <h3>Why choose ReWear?</h3>
+
+            <p>♡ Discover individual fashion finds.</p>
+            <p>✧ Give beautiful pieces another life.</p>
+            <p>♧ Make thoughtful wardrobe choices.</p>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- RELATED PRODUCTS -->
+    <section class="related-products-section section-padding">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">MORE TO LOVE</span>
+          <h2>You might also like</h2>
+          <p>More finds to make your own.</p>
+        </div>
+
+        <a href="shop.html" class="text-link">
+          Explore all finds ↗
+        </a>
+      </div>
+
+      <div class="product-grid" id="relatedProductGrid"></div>
+
+    </section>
+
+    <!-- SELL BANNER -->
+    <section class="sell-section section-padding">
+
+      <div class="sell-content">
+        <span class="eyebrow">GIVE FASHION ANOTHER CHAPTER</span>
+        <h2>Your wardrobe has<br>more stories to tell.</h2>
+        <p>
+          Pass on pieces you no longer wear
+          and let someone else discover their next favourite.
+        </p>
+
+        <a href="sell.html" class="primary-btn">
+          Sell with ReWear ↗
+        </a>
+      </div>
+
+      <div class="sell-art">
+        <span>rewear.</span>
+        <i>♡</i>
+        <small>One wardrobe.<br>Many more stories.</small>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">rewear<span>.</span></a>
+        <p>Your style. Your story. A second life.</p>
+        <small>Fashion deserves another chapter.</small>
+      </div>
+
+      <div>
+        <h4>Discover</h4>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop all</a>
+        <a href="index.html#aesthetics">Find your aesthetic</a>
+      </div>
+
+      <div>
+        <h4>Popular edits</h4>
+        <a href="shop.html">Streetwear</a>
+        <a href="shop.html">Party Nights</a>
+        <a href="shop.html">The CEO Edit</a>
+        <a href="shop.html">Quiet Luxury</a>
+      </div>
+
+      <div>
+        <h4>ReWear</h4>
+        <a href="sell.html">Sell with us</a>
+        <a href="index.html">Our story</a>
+        <a href="index.html">How it works</a>
+      </div>
+
+      <div>
+        <h4>Your space</h4>
+        <a href="#" id="footerAccount">My account</a>
+        <a href="#" id="footerWishlist">My wishlist</a>
+        <a href="cart.html" id="footerBag">Shopping bag</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 ReWear. Made for another life.</span>
+      <span>Thoughtful style, always. ✧</span>
+    </div>
+
+  </footer>
+
+  <!-- MODALS AND NOTIFICATIONS -->
+  <div id="modalContainer"></div>
+  <div id="toastContainer"></div>
+
+  <!-- SHARED JAVASCRIPT -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>

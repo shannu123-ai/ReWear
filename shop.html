@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore pre-loved fashion, curated edits and beautiful finds at ReWear.">
+  <meta name="theme-color" content="#f7f3fa">
+  <title>Shop | ReWear</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    ✦ A little more style. A little less waste. Discover your next favourite.
+  </div>
+
+  <!-- HEADER -->
+  <header class="main-header">
+    <div class="header-main">
+
+      <button class="mobile-menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+
+      <a href="index.html" class="logo" id="homeLogo">
+        rewear<span>.</span>
+      </a>
+
+      <form class="search-container" id="searchForm">
+        <input
+          id="productSearch"
+          type="search"
+          placeholder="Search outfits, brands, aesthetics and more..."
+          autocomplete="off"
+        >
+        <button type="submit" id="searchSubmit" aria-label="Search">⌕</button>
+      </form>
+
+      <div class="header-actions">
+        <button class="header-action" id="loginBtn">
+          <span class="action-icon">♙</span>
+          <span>Account</span>
+        </button>
+
+        <button class="header-action" id="wishlistBtn">
+          <span class="action-icon">♡</span>
+          <span>Wishlist</span>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="header-action" id="cartBtn">
+          <span class="action-icon">♧</span>
+          <span>Bag</span>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="main-nav" id="navLinks">
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Women">Women</button>
+        <div class="mega-menu">
+          <div class="mega-column">
+            <h4>Westernwear</h4>
+            <a href="shop.html" data-category="Tops">Tops</a>
+            <a href="shop.html" data-category="Dresses">Dresses</a>
+            <a href="shop.html" data-category="Jeans">Jeans</a>
+            <a href="shop.html" data-category="Skirts">Skirts</a>
+            <a href="shop.html" data-category="Trousers">Trousers</a>
+          </div>
+
+          <div class="mega-column">
+            <h4>Ethnicwear</h4>
+            <a href="shop.html" data-category="Kurtis">Kurtis</a>
+            <a href="shop.html" data-category="Sarees">Sarees</a>
+            <a href="shop.html" data-category="Lehengas">Lehengas</a>
+            <a href="shop.html" data-category="Ethnic Sets">Ethnic Sets</a>
+          </div>
+
+          <div class="mega-column">
+            <h4>Trending</h4>
+            <a href="shop.html" data-category="Co-ord Sets">Co-ord Sets</a>
+            <a href="shop.html" data-category="Partywear">Partywear</a>
+            <a href="shop.html" data-category="Jackets">Jackets</a>
+            <a href="shop.html" data-category="Activewear">Activewear</a>
+          </div>
+
+          <div class="mega-column">
+            <h4>Complete your look</h4>
+            <a href="shop.html" data-category="Handbags">Handbags</a>
+            <a href="shop.html" data-category="Heels">Heels</a>
+            <a href="shop.html" data-category="Jewellery">Jewellery</a>
+            <a href="shop.html" data-category="Watches">Watches</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Men">Men</button>
+        <div class="mega-menu">
+          <div class="mega-column">
+            <h4>Clothing</h4>
+            <a href="shop.html" data-category="Shirts">Shirts</a>
+            <a href="shop.html" data-category="T-Shirts">T-shirts</a>
+            <a href="shop.html" data-category="Jeans">Jeans</a>
+            <a href="shop.html" data-category="Trousers">Trousers</a>
+          </div>
+
+          <div class="mega-column">
+            <h4>Casual edit</h4>
+            <a href="shop.html" data-category="Hoodies">Hoodies</a>
+            <a href="shop.html" data-category="Jackets">Jackets</a>
+            <a href="shop.html" data-category="Shorts">Shorts</a>
+            <a href="shop.html" data-category="Activewear">Activewear</a>
+          </div>
+
+          <div class="mega-column">
+            <h4>Footwear</h4>
+            <a href="shop.html" data-category="Sneakers">Sneakers</a>
+            <a href="shop.html" data-category="Formal Shoes">Formal Shoes</a>
+            <a href="shop.html" data-category="Loafers">Loafers</a>
+          </div>
+
+          <div class="mega-column">
+            <h4>Accessories</h4>
+            <a href="shop.html" data-category="Watches">Watches</a>
+            <a href="shop.html" data-category="Wallets">Wallets</a>
+            <a href="shop.html" data-category="Sunglasses">Sunglasses</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Kids">Kids</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Babies">Babies</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-audience="Unisex">Unisex</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Footwear">Footwear</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Accessories">Bags & Accessories</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Jewellery">Jewellery</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Beauty & Makeup">Beauty</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Perfumes & Fragrances">Perfumes</button>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" data-department="Watches">Watches</button>
+      </div>
+
+      <a href="sell.html" class="nav-link sell-nav-btn">Sell with us ↗</a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SHOP PAGE INTRO -->
+    <section class="shop-intro section-padding">
+      <span class="eyebrow">THE REWEAR COLLECTION</span>
+      <h1>Find your next favourite.</h1>
+      <p>
+        From everyday essentials to statement pieces,
+        discover fashion that deserves another story.
+      </p>
+    </section>
+
+    <!-- QUICK COLLECTION LINKS -->
+    <section class="catalogue-section section-padding" id="shop">
+
+      <div class="section-heading catalogue-heading">
+        <div>
+          <span class="eyebrow">A SECOND LIFE. A FIRST CHOICE.</span>
+          <h2>Explore the collection</h2>
+          <p>Curated pre-loved fashion, selected for your kind of style.</p>
+        </div>
+
+        <span class="catalogue-meta" id="productCount">
+          Discover the collection
+        </span>
+      </div>
+
+      <div class="quick-category-links" id="quickCategoryLinks">
+        <button class="quick-category active" data-quick="All">All finds</button>
+        <button class="quick-category" data-quick="New Arrivals">New arrivals</button>
+        <button class="quick-category" data-quick="Streetwear">Streetwear</button>
+        <button class="quick-category" data-quick="Party Nights">Party nights</button>
+        <button class="quick-category" data-quick="The CEO Edit">The CEO Edit</button>
+        <button class="quick-category" data-quick="Soft Girl">Soft girl</button>
+        <button class="quick-category" data-quick="Y2K">Y2K</button>
+        <button class="quick-category" data-quick="College Fits">College fits</button>
+        <button class="quick-category" data-quick="Quiet Luxury">Quiet luxury</button>
+        <button class="quick-category" data-quick="Wedding Guest">Occasionwear</button>
+        <button class="quick-category" data-quick="Footwear">Footwear</button>
+        <button class="quick-category" data-quick="Accessories">Accessories</button>
+      </div>
+
+      <!-- CATALOGUE LAYOUT -->
+      <div class="catalogue-layout">
+
+        <!-- FILTER SIDEBAR -->
+        <aside class="filter-sidebar" id="filterSidebar">
+
+          <div class="filter-heading">
+            <h3>Refine your finds</h3>
+            <button class="clear-filter-btn" id="clearFilters">Clear all</button>
+          </div>
+
+          <div class="filter-group">
+            <label for="audienceFilter">Department</label>
+            <select id="audienceFilter">
+              <option value="">All departments</option>
+              <option>Women</option>
+              <option>Men</option>
+              <option>Kids</option>
+              <option>Babies</option>
+              <option>Unisex</option>
+              <option>Footwear</option>
+              <option>Accessories</option>
+              <option>Jewellery</option>
+              <option>Beauty & Makeup</option>
+              <option>Perfumes & Fragrances</option>
+              <option>Watches</option>
+              <option>Lifestyle</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter">
+              <option value="">All categories</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="brandFilter">Brand</label>
+            <select id="brandFilter">
+              <option value="">All brands</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="sizeFilter">Size</label>
+            <select id="sizeFilter">
+              <option value="">All sizes</option>
+              <option>XS</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              <option>Free Size</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="colourFilter">Colour</label>
+            <select id="colourFilter">
+              <option value="">All colours</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="conditionFilter">Condition</label>
+            <select id="conditionFilter">
+              <option value="">All conditions</option>
+              <option>Like New</option>
+              <option>Excellent</option>
+              <option>Good</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="seasonFilter">Season</label>
+            <select id="seasonFilter">
+              <option value="">All seasons</option>
+              <option>Summer</option>
+              <option>Winter</option>
+              <option>All Season</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="ageFilter">Age group</label>
+            <select id="ageFilter">
+              <option value="">All age groups</option>
+              <option>Adult</option>
+              <option>Kids</option>
+              <option>Baby</option>
+            </select>
+          </div>
+
+          <div class="filter-group price-filter">
+            <label>Price range (₹)</label>
+            <input
+              id="minPrice"
+              type="number"
+              min="0"
+              placeholder="Minimum"
+            >
+            <input
+              id="maxPrice"
+              type="number"
+              min="0"
+              placeholder="Maximum"
+            >
+          </div>
+
+          <button class="primary-btn apply-filter-btn" id="applyFilters">
+            Apply filters
+          </button>
+
+        </aside>
+
+        <!-- PRODUCTS AREA -->
+        <div class="products-area">
+
+          <div class="products-toolbar">
+
+            <span class="active-filter-label" id="activeCollection">
+              All products
+            </span>
+
+            <div class="sort-container">
+
+              <button class="mobile-filter-btn" id="mobileFilterBtn">
+                ☷ Filters
+              </button>
+
+              <label for="sortFilter">Sort by</label>
+
+              <select id="sortFilter">
+                <option value="recommended">Recommended</option>
+                <option value="newest">Newest</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+
+            </div>
+          </div>
+
+          <!-- PRODUCT GRID -->
+          <div class="product-grid" id="productGrid">
+            <div class="loading-message">
+              Preparing your collection...
+            </div>
+          </div>
+
+          <!-- EMPTY STATE -->
+          <div class="empty-products" id="noProductsMessage" hidden>
+            <h3>No finds just yet.</h3>
+            <p>Try changing your filters or explore all products.</p>
+            <button class="secondary-btn" id="emptyClearBtn">
+              Clear filters
+            </button>
+          </div>
+
+          <!-- PAGINATION -->
+          <div class="pagination" id="pagination"></div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED EDITS -->
+    <section class="feature-pair section-padding">
+
+      <article>
+        <img
+          src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85"
+          alt="Contemporary street fashion"
+        >
+
+        <div>
+          <span class="eyebrow">YOUR NEXT OBSESSION</span>
+          <h2>Trends come around.<br>Great finds stay.</h2>
+          <p>Explore pieces that bring personality to your wardrobe.</p>
+          <button class="secondary-btn" data-quick="Y2K">
+            Shop the trend edit ↗
+          </button>
+        </div>
+      </article>
+
+      <article>
+        <img
+          src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=1000&q=85"
+          alt="Tailored business fashion"
+        >
+
+        <div>
+          <span class="eyebrow">POLISHED, ALWAYS</span>
+          <h2>Meet your<br>power wardrobe.</h2>
+          <p>Tailored pieces, elevated basics and effortless confidence.</p>
+          <button class="secondary-btn" data-quick="The CEO Edit">
+            Shop the CEO edit ↗
+          </button>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- SELL BANNER -->
+    <section class="sell-section section-padding">
+      <div class="sell-content">
+        <span class="eyebrow">YOUR WARDROBE HAS STORIES</span>
+        <h2>Ready to pass on<br>something lovely?</h2>
+        <p>
+          Give your pre-loved pieces a new home.
+          Make room for your next favourite and let someone
+          else fall in love with your find.
+        </p>
+        <a href="sell.html" class="primary-btn">
+          Start your seller journey ↗
+        </a>
+      </div>
+
+      <div class="sell-art">
+        <span>rewear.</span>
+        <i>♡</i>
+        <small>One wardrobe.<br>Many more stories.</small>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">rewear<span>.</span></a>
+        <p>Your style. Your story. A second life.</p>
+        <small>Fashion deserves another chapter.</small>
+      </div>
+
+      <div>
+        <h4>Discover</h4>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop all</a>
+        <a href="index.html#aesthetics">Find your aesthetic</a>
+        <a href="index.html#departments">Departments</a>
+      </div>
+
+      <div>
+        <h4>Popular edits</h4>
+        <a href="shop.html" data-quick="Streetwear">Streetwear</a>
+        <a href="shop.html" data-quick="Party Nights">Party Nights</a>
+        <a href="shop.html" data-quick="The CEO Edit">The CEO Edit</a>
+        <a href="shop.html" data-quick="Quiet Luxury">Quiet Luxury</a>
+      </div>
+
+      <div>
+        <h4>ReWear</h4>
+        <a href="sell.html">Sell with us</a>
+        <a href="index.html#impact">Our story</a>
+        <a href="index.html#how-it-works">How it works</a>
+      </div>
+
+      <div>
+        <h4>Your space</h4>
+        <a href="#" id="footerAccount">My account</a>
+        <a href="#" id="footerWishlist">My wishlist</a>
+        <a href="cart.html" id="footerBag">Shopping bag</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 ReWear. Made for another life.</span>
+      <span>Thoughtful style, always. ✧</span>
+    </div>
+
+  </footer>
+
+  <!-- MODALS AND NOTIFICATIONS -->
+  <div id="modalContainer"></div>
+  <div id="toastContainer"></div>
+
+  <!-- SHARED JAVASCRIPT -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
